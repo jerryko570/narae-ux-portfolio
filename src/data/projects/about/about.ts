@@ -50,6 +50,14 @@ export const aboutStrengths = [
   },
 ] as const
 
+// ─── 개발자 포트폴리오 링크 (강점 섹션 하단) ───────────────────
+export const aboutDevPortfolio = {
+  description:
+    '개발 프로젝트·트러블슈팅·학습 기록은 개발자 포트폴리오에 따로 정리했습니다.',
+  label: '개발자 포트폴리오 보기',
+  url: 'https://narae-dev-portfolio.vercel.app',
+}
+
 // ─── 블로그 자동화 파이프라인 ─────────────────────────────────
 export const aboutBlog = {
   badge: 'AUTOMATION',
